@@ -1,0 +1,6 @@
+{
+  "name": "Rybna Uczta",
+  "description": "Lokalny sprzedawca ryb wędzonych i świeżych w Nowych Grochalach - Rybna Uczta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

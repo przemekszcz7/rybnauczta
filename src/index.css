@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #0B1F2A;
+  --color-brand-secondary: #112233;
+  --color-brand-gold: #C9A84C;
+  --color-brand-gold-light: #E8C96A;
+  --color-brand-cream: #F0EAD6;
+  --color-brand-steel: #9BADB7;
+  --color-brand-line: rgba(201, 168, 76, 0.3);
+  --color-brand-footer: #060F15;
+  
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Source Sans 3", sans-serif;
+  --font-mono: "Courier Prime", Courier, monospace;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Custom dark scrollbar matching the ocean depth theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0B1F2A;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9A84C80;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A84C;
+}
+
